@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rpg-ai-selfie",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat, browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools, and monitor portrait orders and job outputs.",
   "author": {
     "name": "Peacekeeper Enterprises, LLC",

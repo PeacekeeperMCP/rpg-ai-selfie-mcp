@@ -3,7 +3,7 @@
   "name": "io.github.PeacekeeperMCP/rpg-ai-selfie",
   "title": "RPG AI Selfie",
   "description": "Generate face-locked fantasy RPG portraits, browse selfie pools, and manage generation jobs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://rpgaiselfie.com/connect",
   "repository": {
     "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
