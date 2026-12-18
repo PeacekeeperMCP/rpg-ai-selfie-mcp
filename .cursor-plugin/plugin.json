@@ -17,6 +17,6 @@
     "character-art",
     "rpg"
   ],
-  "logo": "assets/icon.png",
+  "logo": "assets/icon.svg",
   "mcpServers": "./mcp.json"
 }
