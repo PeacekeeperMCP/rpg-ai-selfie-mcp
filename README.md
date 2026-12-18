@@ -4,7 +4,7 @@
 
 [![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-configured-00a67e)](https://github.com/hashgraph-online/hol-guard)
 [![MCP Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://rpgaiselfie.com/mcp)
-[![Official MCP Registry](https://img.shields.io/badge/Official%20Registry-io.github.PeacekeeperMCP%2Frpg-ai-selfie-informational)](https://registry.modelcontextprotocol.io/v0.1/servers?search=PeacekeeperMCP)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20Registry-io.github.PeacekeeperMCP%2Frpg--ai--selfie-informational)](https://registry.modelcontextprotocol.io/v0.1/servers?search=PeacekeeperMCP)
 
 Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat, browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools, and monitor portrait orders and job outputs.
 
