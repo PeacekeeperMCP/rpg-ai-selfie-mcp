@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PeacekeeperMCP/rpg-ai-selfie",
+  "title": "RPG AI Selfie",
+  "description": "Generate face-locked fantasy RPG portraits, browse selfie pools, and manage generation jobs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rpgaiselfie.com/connect",
+  "repository": {
+    "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "384x384"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rpgaiselfie.com/mcp"
+    }
+  ]
+}

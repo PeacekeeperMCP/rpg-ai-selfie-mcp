@@ -1,0 +1,15 @@
+{
+  "name": "rpg-ai-selfie",
+  "version": "1.0.0",
+  "description": "Generate face-locked fantasy RPG portraits, browse selfie pools, and manage generation jobs.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "rpg-ai-selfie": {
+      "type": "http",
+      "url": "https://rpgaiselfie.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

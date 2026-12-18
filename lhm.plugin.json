@@ -1,0 +1,76 @@
+{
+  "identifier": "rpg-ai-selfie",
+  "name": "RPG AI Selfie",
+  "version": "1.0.0",
+  "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat, browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools, and monitor portrait orders and job outputs.",
+  "author": "PeacekeeperMCP",
+  "authorUrl": "https://github.com/PeacekeeperMCP",
+  "homepage": "https://rpgaiselfie.com",
+  "icon": "https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.png",
+  "category": "media-generate",
+  "tags": [
+    "rpg-ai-selfie",
+    "portraits",
+    "remote-mcp",
+    "oauth"
+  ],
+  "cloudEndpoint": "https://rpgaiselfie.com/mcp",
+  "tools": [
+    {
+      "name": "list_character_options",
+      "description": "Browse 39+ character races, 30 classes/scenes, and 8 supported poses.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_selfie_pools",
+      "description": "List saved selfie pools on your RPG AI Selfie account.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_orders",
+      "description": "List custom portrait orders and order metadata.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_recent_jobs",
+      "description": "Check recent portrait generation job statuses and output links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "create_selfie_pool",
+      "description": "Create a new selfie pool for face-locked character portrait runs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "add_selfie_to_pool",
+      "description": "Add an uploaded photo reference to an existing selfie pool.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "generate_portrait",
+      "description": "Generate a custom fantasy RPG portrait order (uses account gold/credits).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

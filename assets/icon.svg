@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>RPG AI Selfie Logo</title>
+  <defs>
+    <linearGradient id="rpg-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2e93"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <linearGradient id="rpg-p" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4db8"/>
+      <stop offset="100%" stop-color="#c01674"/>
+    </linearGradient>
+    <linearGradient id="rpg-c" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="rpg-s" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff2e93"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <clipPath id="clip-in"><rect x="17" y="17" width="222" height="222" rx="57"/></clipPath>
+    <clipPath id="clip-l"><polygon points="0,0 164,0 92,256 0,256"/></clipPath>
+    <clipPath id="clip-r"><polygon points="164,0 256,0 256,256 92,256"/></clipPath>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="60" fill="#080614" stroke="url(#rpg-b)" stroke-width="6"/>
+  <g clip-path="url(#clip-in)">
+    <g fill="#e879f9" opacity=".85">
+      <path d="M54 74l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z"/>
+      <path d="M36 112l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#f472b6"/>
+      <path d="M52 146l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z"/>
+      <path d="M214 82l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#38bdf8"/>
+      <path d="M224 134l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#818cf8"/>
+      <circle cx="82" cy="40" r="1.6" fill="#f472b6"/>
+      <circle cx="192" cy="56" r="1.8" fill="#a78bfa"/>
+      <circle cx="62" cy="186" r="1.5" fill="#f472b6"/>
+      <circle cx="176" cy="204" r="1.6" fill="#38bdf8"/>
+    </g>
+    <g clip-path="url(#clip-l)">
+      <path d="M128 56L74 78v48c0 36 24 60 54 76 30-16 54-40 54-76V78z" fill="url(#rpg-p)" opacity=".28"/>
+      <path d="M128 56L74 78v48c0 36 24 60 54 76 30-16 54-40 54-76V78z" fill="none" stroke="#ff2e93" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M128 74L92 90v34c0 26 16 44 36 56 20-12 36-30 36-56V90z" fill="#ff2e93" opacity=".88"/>
+      <polygon points="128,96 152,126 128,156 104,126" fill="#ffd1eb"/>
+    </g>
+    <g clip-path="url(#clip-r)">
+      <path d="M128 56L74 78v48c0 36 24 60 54 76 30-16 54-40 54-76V78z" fill="url(#rpg-c)" opacity=".28"/>
+      <path d="M128 56L74 78v48c0 36 24 60 54 76 30-16 54-40 54-76V78z" fill="none" stroke="#00d4ff" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M128 74l36 16v34c0 26-16 44-36 56-20-12-36-30-36-56V90z" fill="#00d4ff" opacity=".88"/>
+      <polygon points="128,96 152,126 128,156 104,126" fill="#cffafe"/>
+    </g>
+    <line x1="164" y1="12" x2="92" y2="244" stroke="url(#rpg-s)" stroke-width="9" stroke-linecap="round" opacity=".32"/>
+    <line x1="164" y1="12" x2="92" y2="244" stroke="url(#rpg-s)" stroke-width="4.5" stroke-linecap="round" opacity=".85"/>
+    <line x1="164" y1="12" x2="92" y2="244" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <rect x="148" y="42" width="3" height="3" fill="#ff85d0"/>
+    <rect x="155" y="54" width="2.5" height="2.5" fill="#ffffff"/>
+    <rect x="136" y="76" width="3" height="3" fill="#f0abfc"/>
+    <rect x="133" y="102" width="3" height="3" fill="#ffffff"/>
+    <rect x="112" y="142" width="3" height="3" fill="#7dd3fc"/>
+    <rect x="116" y="168" width="2.5" height="2.5" fill="#ffffff"/>
+    <rect x="97" y="198" width="3" height="3" fill="#38bdf8"/>
+    <rect x="103" y="218" width="2.5" height="2.5" fill="#00d4ff"/>
+    <g fill="none" stroke="#ff2e93" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity=".28">
+      <path d="M44 70V48q0-4 4-4h22"/><path d="M186 44h22q4 0 4 4v22"/>
+      <path d="M44 186v22q0 4 4 4h22"/><path d="M186 212h22q4 0 4-4v-22"/>
+    </g>
+    <g fill="none" stroke="#ff5ec4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M44 70V48q0-4 4-4h22"/><path d="M186 44h22q4 0 4 4v22"/>
+      <path d="M44 186v22q0 4 4 4h22"/><path d="M186 212h22q4 0 4-4v-22"/>
+    </g>
+  </g>
+</svg>

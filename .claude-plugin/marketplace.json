@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rpg-ai-selfie-marketplace",
+  "description": "Official RPG AI Selfie Claude Code plugin.",
+  "owner": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "plugins": [
+    {
+      "name": "rpg-ai-selfie",
+      "source": "./",
+      "description": "Generate face-locked fantasy RPG portraits, browse selfie pools, and manage generation jobs.",
+      "category": "productivity",
+      "tags": [
+        "rpg-ai-selfie",
+        "portraits",
+        "fantasy",
+        "remote-mcp"
+      ]
+    }
+  ]
+}
