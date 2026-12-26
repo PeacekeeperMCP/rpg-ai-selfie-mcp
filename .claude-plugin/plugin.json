@@ -27,5 +27,6 @@
       "rpgaiselfie.com"
     ]
   },
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
 }

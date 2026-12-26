@@ -1,0 +1,55 @@
+{
+  "name": "@peacekeepermcp/rpg-ai-selfie",
+  "version": "1.0.1",
+  "description": "Official remote MCP server plugin for RPG AI Selfie. Browse fantasy RPG races, classes, and poses, manage consensual selfie pools, and generate custom character portraits.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://rpgaiselfie.com/connect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp.git",
+    "directory": "openclaw"
+  },
+  "bugs": {
+    "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp/issues"
+  },
+  "keywords": [
+    "rpg-ai-selfie",
+    "mcp",
+    "oauth",
+    "fantasy-portraits",
+    "character-art",
+    "rpg"
+  ],
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "hostTargets": [
+      "openclaw"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.1",
+      "minGatewayVersion": "2026.12.1"
+    },
+    "build": {
+      "openclawVersion": "2026.12.1"
+    },
+    "install": {
+      "clawhubSpec": "@peacekeepermcp/rpg-ai-selfie",
+      "minHostVersion": ">=2026.12.1"
+    }
+  }
+}
