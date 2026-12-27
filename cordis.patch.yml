@@ -1,0 +1,9 @@
+- insert:
+    - id: mcp-server-rpg-ai-selfie
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: rpg-ai-selfie
+        transport: streamable-http
+        url: https://rpgaiselfie.com/mcp
+        oauth:
+          credentialKey: mcp-client/rpg-ai-selfie
