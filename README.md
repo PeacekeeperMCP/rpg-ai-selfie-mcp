@@ -1,5 +1,7 @@
 # RPG AI Selfie MCP
 
+<meta name="mcpmails-verify" content="rpg-ai-selfie">
+
 <div align="center">
 <img src="./assets/icon.svg" width=20%> 
 </div>
