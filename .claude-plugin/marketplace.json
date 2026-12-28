@@ -1,5 +1,5 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "rpg-ai-selfie-marketplace",
   "description": "Official RPG AI Selfie Claude Code plugin.",
   "owner": {
@@ -12,7 +12,7 @@
       "name": "rpg-ai-selfie",
       "source": "./",
       "description": "Generate face-locked fantasy RPG portraits, browse selfie pools, and manage generation jobs.",
-      "category": "productivity",
+      "category": "creativity",
       "tags": [
         "rpg-ai-selfie",
         "portraits",

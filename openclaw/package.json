@@ -1,8 +1,10 @@
 {
   "name": "@peacekeepermcp/rpg-ai-selfie",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server plugin for RPG AI Selfie. Browse fantasy RPG races, classes, and poses, manage consensual selfie pools, and generate custom character portraits.",
   "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
   "license": "MIT",
   "author": {
     "name": "Peacekeeper Enterprises, LLC",
@@ -29,6 +31,7 @@
   "files": [
     "index.js",
     "openclaw.plugin.json",
+    "skills",
     "assets",
     "README.md",
     "LICENSE"

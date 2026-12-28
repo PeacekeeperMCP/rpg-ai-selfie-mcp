@@ -1,11 +1,11 @@
 {
   "identifier": "rpg-ai-selfie",
   "name": "RPG AI Selfie",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat, browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools, and monitor portrait orders and job outputs.",
-  "author": "PeacekeeperMCP",
-  "authorUrl": "https://github.com/PeacekeeperMCP",
-  "homepage": "https://rpgaiselfie.com",
+  "author": "Peacekeeper Enterprises, LLC",
+  "authorUrl": "https://www.peacekeeper.com/",
+  "homepage": "https://rpgaiselfie.com/connect",
   "icon": "https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.png",
   "category": "media-generate",
   "tags": [
@@ -17,32 +17,74 @@
   "cloudEndpoint": "https://rpgaiselfie.com/mcp",
   "tools": [
     {
-      "name": "list_character_options",
-      "description": "Browse 39+ character races, 30 classes/scenes, and 8 supported poses.",
+      "name": "list_selfie_pools",
+      "description": "List the signed-in user's selfie pools (people) available for portrait generation.",
       "inputSchema": {
         "type": "object",
         "properties": {}
       }
     },
     {
-      "name": "list_selfie_pools",
-      "description": "List saved selfie pools on your RPG AI Selfie account.",
+      "name": "list_character_options",
+      "description": "List the available races, classes, and poses to use when generating an RPG portrait. Returns the exact name strings to pass to generate_portrait.",
       "inputSchema": {
         "type": "object",
         "properties": {}
+      }
+    },
+    {
+      "name": "get_order",
+      "description": "Fetch a single portrait order for the signed-in user, including per-job status and signed URLs for any completed portraits.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "orderId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Order ID returned from `generate_portrait` or `list_orders`."
+          }
+        },
+        "required": [
+          "orderId"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "list_orders",
-      "description": "List custom portrait orders and order metadata.",
+      "description": "List the signed-in user's recent RPG portrait orders, most recent first.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "Max number of orders to return (default 10)."
+          }
+        },
+        "additionalProperties": false
       }
     },
     {
       "name": "list_recent_jobs",
-      "description": "Check recent portrait generation job statuses and output links.",
+      "description": "List the signed-in user's recent generation jobs (status, character, timestamps).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "Max number of jobs to return (default 10)."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_gold_balance",
+      "description": "Return the signed-in user's current gold balance.",
       "inputSchema": {
         "type": "object",
         "properties": {}
@@ -50,26 +92,118 @@
     },
     {
       "name": "create_selfie_pool",
-      "description": "Create a new selfie pool for face-locked character portrait runs.",
+      "description": "Create a new selfie pool (a 'person') for the signed-in user. Returns the new pool's id for use with add_selfie_to_pool and generate_portrait.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "description": "Display name for the person (e.g. 'Alex', 'Mom', 'Player 1')."
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "add_selfie_to_pool",
-      "description": "Add an uploaded photo reference to an existing selfie pool.",
+      "description": "Upload a selfie photo (imageUrl or imageBase64 + mimeType) into one of the signed-in user's pools.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "poolId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Selfie pool ID (from list_selfie_pools / create_selfie_pool)."
+          },
+          "imageUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "Public https URL to fetch. Mutually exclusive with imageBase64."
+          },
+          "imageBase64": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Raw base64-encoded image bytes (no `data:` prefix). Requires mimeType."
+          },
+          "mimeType": {
+            "type": "string",
+            "enum": [
+              "image/jpeg",
+              "image/jpg",
+              "image/png",
+              "image/webp"
+            ],
+            "description": "Required when using imageBase64. One of image/jpeg, image/png, image/webp."
+          }
+        },
+        "required": [
+          "poolId"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "generate_portrait",
-      "description": "Generate a custom fantasy RPG portrait order (uses account gold/credits).",
+      "description": "Generate one or more RPG-style fantasy portraits for the signed-in user using one of their selfie pools. Costs gold from the user's balance.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "poolId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Selfie pool ID from `list_selfie_pools`."
+          },
+          "race": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50,
+            "description": "Race name (e.g. 'Elf'). See `list_character_options`."
+          },
+          "classes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 50
+            },
+            "minItems": 1,
+            "maxItems": 20,
+            "description": "One or more class names. Portraits cycle through them."
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "description": "How many portraits to generate."
+          },
+          "pose": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50,
+            "description": "Optional pose name."
+          },
+          "presentation": {
+            "type": "string",
+            "enum": [
+              "match",
+              "masculine",
+              "feminine"
+            ],
+            "description": "Optional gender presentation override; defaults to matching the selfie."
+          }
+        },
+        "required": [
+          "poolId",
+          "race",
+          "classes",
+          "quantity"
+        ],
+        "additionalProperties": false
       }
     }
   ]

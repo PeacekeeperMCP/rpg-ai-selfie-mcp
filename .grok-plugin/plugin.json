@@ -1,6 +1,6 @@
 {
   "name": "rpg-ai-selfie",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat, browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools, and monitor portrait orders and job outputs.",
   "author": {
     "name": "Peacekeeper Enterprises, LLC",
@@ -8,6 +8,7 @@
     "url": "https://www.peacekeeper.com/"
   },
   "homepage": "https://rpgaiselfie.com/connect",
+  "repository": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
   "license": "MIT",
   "keywords": [
     "rpg-ai-selfie",
@@ -15,5 +16,7 @@
     "character-art",
     "rpg"
   ],
-  "logo": "assets/icon.svg"
+  "logo": "assets/icon.svg",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
 }

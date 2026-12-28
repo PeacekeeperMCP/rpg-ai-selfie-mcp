@@ -2,16 +2,19 @@
   "id": "rpg-ai-selfie",
   "name": "RPG AI Selfie",
   "description": "Browse 39+ fantasy races, 30 classes/scenes, and 8 poses, manage selfie pools, check orders and gold balance, and create RPG portraits via OAuth MCP.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "categories": [
     "media"
   ],
-  "homepage": "https://rpgaiselfie.com",
+  "homepage": "https://rpgaiselfie.com/connect",
   "privacyPolicyUrl": "https://rpgaiselfie.com/privacy-policy",
   "termsOfServiceUrl": "https://rpgaiselfie.com/terms-and-conditions",
   "recommendedPrompts": [
-    "List available RPG AI Selfie character races, classes, and poses.",
+    "List available character races, classes, and poses.",
     "Show my selfie pools, recent portrait jobs, and gold balance."
+  ],
+  "skills": [
+    "./skills"
   ],
   "activation": {
     "onStartup": false
