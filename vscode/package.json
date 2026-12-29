@@ -1,0 +1,60 @@
+{
+  "name": "rpg-ai-selfie-mcp",
+  "displayName": "RPG AI Selfie MCP",
+  "description": "Connects VS Code to RPG AI Selfie via remote MCP (Streamable HTTP + OAuth 2.1). Requires GitHub Copilot Chat or a compatible VS Code chat agent. Free to browse; portrait generation uses gold credits.",
+  "version": "1.0.2",
+  "publisher": "peacekeeper",
+  "pricing": "Free",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#1f1030",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "remote-mcp",
+    "oauth",
+    "copilot",
+    "chat",
+    "agent",
+    "language-model-tools",
+    "rpg-ai-selfie",
+    "fantasy-portraits",
+    "character-art",
+    "rpg",
+    "image-generation"
+  ],
+  "main": "./extension.js",
+  "browser": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "rpg-ai-selfie",
+        "label": "RPG AI Selfie"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp.git"
+  },
+  "homepage": "https://rpgaiselfie.com/connect",
+  "bugs": {
+    "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp/issues",
+    "email": "mcp@peacekeeper.com"
+  },
+  "qna": "marketplace",
+  "scripts": {
+    "check": "node --check extension.js"
+  }
+}
